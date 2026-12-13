@@ -1,0 +1,2 @@
+# Fantasy XI uses Python 3 standard library modules only (tkinter, ttk, sqlite3, unittest).
+# No third-party packages are strictly required to run the application or test suite.
